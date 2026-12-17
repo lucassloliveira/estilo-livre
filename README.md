@@ -35,9 +35,9 @@ estilo-livre/
 └── img/
     ├── home__img.jpg    # Imagem do hero
     ├── estilo-livre.webp # Imagem da seção Sobre Nós
-    ├── rafael.jpg       # Avatar depoimento 1
-    ├── lucas.jpg        # Avatar depoimento 2
-    └── bruno.jpg        # Avatar depoimento 3
+    ├── rafael.webp       # Avatar depoimento 1
+    ├── lucas.webp        # Avatar depoimento 2
+    └── bruno.webp        # Avatar depoimento 3
 ```
 
 ---
