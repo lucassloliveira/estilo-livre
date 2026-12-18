@@ -33,7 +33,7 @@ estilo-livre/
 │   └── style.css       # Estilos customizados
 │
 └── img/
-    ├── home__img.jpg    # Imagem do hero
+    ├── home__img.webp    # Imagem do hero
     ├── estilo-livre.webp # Imagem da seção Sobre Nós
     ├── rafael.webp       # Avatar depoimento 1
     ├── lucas.webp        # Avatar depoimento 2
