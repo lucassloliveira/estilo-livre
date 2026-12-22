@@ -37,7 +37,7 @@ section {
     min-height: 60vh; /* Mobile-first */
 
     /* Imagem do fundo */
-    background-image: url(/../img/home__img.webp);
+    background-image: url(../img/home__img.webp);
     background-size: cover;        /* cobre todo o espaço sem distorcer */
     background-position: center;   /* centraliza o foco da imagem */
     background-attachment: scroll; /* scroll no mobile */
