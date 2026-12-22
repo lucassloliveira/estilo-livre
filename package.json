@@ -1,0 +1,27 @@
+{
+  "name": "estilo-livre",
+  "version": "1.0.0",
+  "description": "Landing page da barbearia fictícia Estilo Livre",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "node build.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lucassloliveira/estilo-livre.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/lucassloliveira/estilo-livre/issues"
+  },
+  "homepage": "https://github.com/lucassloliveira/estilo-livre#readme",
+  "devDependencies": {
+    "clean-css-cli": "^5.6.3",
+    "html-minifier-terser": "^7.2.0"
+  },
+  "script": {
+    "build": "node build.js"
+  }
+}
